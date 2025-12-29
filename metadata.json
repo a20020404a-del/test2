@@ -1,0 +1,7 @@
+{
+  "name": "Lumière Nail Studio",
+  "description": "A sophisticated nail salon website featuring an AI-powered design consultant that provides personalized nail art suggestions and concept generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
